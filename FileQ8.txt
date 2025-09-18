@@ -1,0 +1,4 @@
+Hello world!!
+This is a test file for Problem8.
+Aim is to reading content line by line.
+Using read() system call in C.
